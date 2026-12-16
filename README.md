@@ -1,20 +1,17 @@
 # Varun Pandrangi
 
-I work across full-stack applications, applied machine learning, and data analysis. These projects show the interfaces, data pipelines, and model evaluation behind that work.
+I build full-stack applications, machine-learning demos, and data tools. Each project below has its own setup guide, a walkthrough or results, and notes on what can be verified locally.
 
-## Selected projects
+## Projects
 
-| Project | What to explore |
+| Project | What it helps people do |
 | --- | --- |
-| [Groupd](https://github.com/VarunPandrangi/groupd) | Assignment management for student teams and instructors, with group and individual submissions. [Live demo](https://groupd-navy.vercel.app) |
-| [ProcureX](https://github.com/VarunPandrangi/procurex-bidding-platform) | A buyer and supplier bidding workflow with sealed bids, rankings, and audit history. |
-| [OPSD PowerDesk](https://github.com/VarunPandrangi/opsd-powerdesk) | Day-ahead electricity load forecasting with SARIMA and GRU, plus a dashboard that replays saved forecast results. |
-| [DeBERTa Sentiment Analysis](https://github.com/VarunPandrangi/deberta-sentiment-analysis) | A Sentiment140 classifier with a TF-IDF comparison, saved metrics, and a Gradio interface. |
-
-## More projects
-
-- [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) forecasts from spreadsheet price histories and ships with a synthetic Streamlit demo.
-- [CPU LLM Inference API](https://github.com/VarunPandrangi/cpu-llm-inference-api) serves a small causal language model behind FastAPI.
-- [bioRxiv Abstract Classification](https://github.com/VarunPandrangi/biorxiv-abstract-classification) compares a reproducible TF-IDF baseline with biomedical transformer experiments.
-- [Power Line Corridor Encroachment Detection](https://github.com/VarunPandrangi/powerline-corridor-encroachment) explores Sentinel-2 imagery and corridor masks for remote sensing.
-- [MediCrypt](https://github.com/VarunPandrangi/medicrypt-record-vault) is a Team Backlogged hackathon prototype for recording document fingerprints on a local Ethereum network.
+| [bioRxiv Abstract Classification](https://github.com/VarunPandrangi/biorxiv-abstract-classification) | Triage research abstracts with a reproducible comparison of classical and transformer text classifiers. |
+| [CPU LLM Inference API](https://github.com/VarunPandrangi/cpu-llm-inference-api) | Run text generation on CPU and measure request latency with a repeatable benchmark. |
+| [DeBERTa Sentiment Analysis](https://github.com/VarunPandrangi/deberta-sentiment-analysis) | Review sentiment scores for short feedback alongside the exact text the model received. |
+| [Groupd](https://github.com/VarunPandrangi/groupd) | Coordinate student teams, publish assignments, and review submissions in one course workspace. [Live demo](https://groupd-navy.vercel.app) |
+| [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) | Turn spreadsheet prices into volatility checks and compare a trend forecast with a last-price baseline. |
+| [MediCrypt](https://github.com/VarunPandrangi/medicrypt-record-vault) | Register and verify a synthetic document fingerprint in Team Backlogged’s local Ethereum prototype. |
+| [OPSD PowerDesk](https://github.com/VarunPandrangi/opsd-powerdesk) | Inspect electricity-demand forecasts, intervals, and flagged hours in an interactive replay. |
+| [Power Line Corridor Encroachment Detection](https://github.com/VarunPandrangi/powerline-corridor-encroachment) | Check paired satellite imagery and corridor masks for a model that prioritizes patches for review. |
+| [ProcureX](https://github.com/VarunPandrangi/procurex-bidding-platform) | Run a competitive enquiry from supplier invitations and sealed bids through ranking and award history. |
