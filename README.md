@@ -9,7 +9,7 @@ I build full-stack applications, machine-learning demos, and data tools. Each pr
 | [bioRxiv Abstract Classification](https://github.com/VarunPandrangi/biorxiv-abstract-classification) | Triage research abstracts with a reproducible comparison of classical and transformer text classifiers. |
 | [CPU LLM Inference API](https://github.com/VarunPandrangi/cpu-llm-inference-api) | Run text generation on CPU and measure request latency with a repeatable benchmark. |
 | [DeBERTa Sentiment Analysis](https://github.com/VarunPandrangi/deberta-sentiment-analysis) | Review sentiment scores for short feedback alongside the exact text the model received. |
-| [Groupd](https://github.com/VarunPandrangi/groupd) | Coordinate student teams, publish assignments, and review submissions in one course workspace. [Live demo](https://groupd-navy.vercel.app) |
+| [Groupd](https://github.com/VarunPandrangi/groupd) | Coordinate student teams, publish assignments, and review submissions in one course workspace. |
 | [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) | Turn spreadsheet prices into volatility checks and compare a trend forecast with a last-price baseline. |
 | [MediCrypt](https://github.com/VarunPandrangi/medicrypt-record-vault) | Register and verify a synthetic document fingerprint in Team Backlogged’s local Ethereum prototype. |
 | [OPSD PowerDesk](https://github.com/VarunPandrangi/opsd-powerdesk) | Inspect electricity-demand forecasts, intervals, and flagged hours in an interactive replay. |
