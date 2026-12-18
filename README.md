@@ -1,5 +1,7 @@
 # Varun Pandrangi
 
+[Workflow overview](#workflow-overview) · [Quick check](#quick-check)
+
 I build full-stack applications and applied machine-learning tools. My projects cover role-based workflows, real-time bidding, data pipelines, forecasting, and model evaluation.
 
 I work with TypeScript, React, Node.js, Python, PostgreSQL, MongoDB, and Redis. The project links below lead to setup instructions, workflow diagrams, and reproducible results where available.
@@ -19,3 +21,19 @@ I work with TypeScript, React, Node.js, Python, PostgreSQL, MongoDB, and Redis. 
 | [OPSD PowerDesk](https://github.com/VarunPandrangi/opsd-powerdesk) | Inspect electricity-demand forecasts, intervals, and flagged hours in an interactive replay. |
 | [Power Line Corridor Encroachment Detection](https://github.com/VarunPandrangi/powerline-corridor-encroachment) | Check paired satellite imagery and corridor masks for a model that prioritizes patches for review. |
 | [ProcureX](https://github.com/VarunPandrangi/procurex-bidding-platform) | Run competitive enquiries and follow-up negotiations with separate buyer and supplier views, award previews, and an audit trail. |
+
+## Workflow overview
+
+![Project documentation](docs/workflow.svg)
+
+1. Choose a project.
+2. Review the screenshots.
+3. Read the setup steps.
+4. Check the results.
+
+## Quick check
+
+1. Open a project from the index.
+2. Review its README.
+3. Use the local setup steps to run the project.
+4. Check the documented outputs for the workflow you ran.
