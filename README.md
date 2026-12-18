@@ -37,3 +37,5 @@ I work with TypeScript, React, Node.js, Python, PostgreSQL, MongoDB, and Redis. 
 2. Review its README.
 3. Use the local setup steps to run the project.
 4. Check the documented outputs for the workflow you ran.
+
+![Use the project index to find setup instructions, walkthroughs, and results.](docs/workflow.svg)
