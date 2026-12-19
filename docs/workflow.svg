@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 446" role="img" aria-labelledby="title desc">
   <title id="title">Forecast errors on historical test data</title>
-  <desc id="desc">Shorter bars indicate lower error. PowerDesk improves on weekly demand forecasts in all three grids. Condition adjustment reduces remaining-life error in each of the four simulated engine sets.</desc>
+  <desc id="desc">Shorter bars indicate lower error. PowerDesk improves on weekly demand forecasts in all three grids. The wear model reduces remaining-life error in each of the four simulated engine sets.</desc>
   <rect width="1040" height="446" rx="16" fill="#101926"/>
   <path d="M520 82v330M32 62h976" stroke="#34465c"/>
   <g font-family="system-ui,sans-serif" fill="#f7f5ed">
@@ -10,34 +10,34 @@
       <text y="103" font-size="26" font-weight="600">Electricity demand</text>
       <text y="130" font-size="16" fill="#bac9dc">Mean absolute error · MW</text>
       <path d="M0 159h21" stroke="#eaae78" stroke-width="7"/><text x="30" y="165" font-size="16">Last week</text>
-      <path d="M165 159h21" stroke="#88c4ff" stroke-width="7"/><text x="195" y="165" font-size="16">Boosted model</text>
+      <path d="M165 159h21" stroke="#88c4ff" stroke-width="7"/><text x="195" y="165" font-size="16">Blended model</text>
       <text y="217" font-size="17">Germany</text>
       <path d="M102 201h213" stroke-width="10" stroke="#eaae78"/><text x="447" y="206" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">2142.63</text>
-      <path d="M102 221h153" stroke-width="10" stroke="#88c4ff"/><text x="447" y="226" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">1542.49</text>
+      <path d="M102 221h147" stroke-width="10" stroke="#88c4ff"/><text x="447" y="226" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">1479.48</text>
       <text y="297" font-size="17">Spain</text>
       <path d="M102 281h115" stroke-width="10" stroke="#eaae78"/><text x="447" y="286" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">1163.90</text>
-      <path d="M102 301h78" stroke-width="10" stroke="#88c4ff"/><text x="447" y="306" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">788.39</text>
+      <path d="M102 301h77" stroke-width="10" stroke="#88c4ff"/><text x="447" y="306" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">775.38</text>
       <text y="377" font-size="17">France</text>
       <path d="M102 361h236" stroke-width="10" stroke="#eaae78"/><text x="447" y="366" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">2377.54</text>
-      <path d="M102 381h155" stroke-width="10" stroke="#88c4ff"/><text x="447" y="386" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">1558.51</text>
+      <path d="M102 381h147" stroke-width="10" stroke="#88c4ff"/><text x="447" y="386" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">1476.71</text>
     </g>
     <g transform="translate(552 0)">
       <text y="103" font-size="26" font-weight="600">Engine life</text>
       <text y="130" font-size="16" fill="#bac9dc">Root mean square error · cycles</text>
       <path d="M0 159h21" stroke="#eaae78" stroke-width="7"/><text x="30" y="165" font-size="16">Prior model</text>
-      <path d="M165 159h21" stroke="#88c4ff" stroke-width="7"/><text x="195" y="165" font-size="16">Adjusted model</text>
+      <path d="M165 159h21" stroke="#88c4ff" stroke-width="7"/><text x="195" y="165" font-size="16">Wear blend</text>
       <text y="217" font-size="17">FD001</text>
-      <path d="M102 201h163" stroke-width="10" stroke="#eaae78"/><text x="447" y="206" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">19.745</text>
-      <path d="M102 221h120" stroke-width="10" stroke="#88c4ff"/><text x="447" y="226" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">14.515</text>
+      <path d="M102 201h131" stroke-width="10" stroke="#eaae78"/><text x="447" y="206" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">14.515</text>
+      <path d="M102 221h113" stroke-width="10" stroke="#88c4ff"/><text x="447" y="226" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">12.526</text>
       <text y="275" font-size="17">FD002</text>
-      <path d="M102 259h231" stroke-width="10" stroke="#eaae78"/><text x="447" y="264" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">27.909</text>
-      <path d="M102 279h217" stroke-width="10" stroke="#88c4ff"/><text x="447" y="284" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">26.246</text>
+      <path d="M102 259h236" stroke-width="10" stroke="#eaae78"/><text x="447" y="264" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">26.246</text>
+      <path d="M102 279h217" stroke-width="10" stroke="#88c4ff"/><text x="447" y="284" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">24.089</text>
       <text y="333" font-size="17">FD003</text>
-      <path d="M102 317h152" stroke-width="10" stroke="#eaae78"/><text x="447" y="322" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">18.344</text>
-      <path d="M102 337h123" stroke-width="10" stroke="#88c4ff"/><text x="447" y="342" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">14.848</text>
+      <path d="M102 317h134" stroke-width="10" stroke="#eaae78"/><text x="447" y="322" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">14.848</text>
+      <path d="M102 337h110" stroke-width="10" stroke="#88c4ff"/><text x="447" y="342" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">12.187</text>
       <text y="391" font-size="17">FD004</text>
-      <path d="M102 375h237" stroke-width="10" stroke="#eaae78"/><text x="447" y="380" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">28.614</text>
-      <path d="M102 395h217" stroke-width="10" stroke="#88c4ff"/><text x="447" y="400" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">26.306</text>
+      <path d="M102 375h237" stroke-width="10" stroke="#eaae78"/><text x="447" y="380" fill="#eaae78" font-family="monospace" font-size="16" text-anchor="end">26.306</text>
+      <path d="M102 395h221" stroke-width="10" stroke="#88c4ff"/><text x="447" y="400" fill="#88c4ff" font-family="monospace" font-size="16" text-anchor="end">24.541</text>
     </g>
   </g>
 </svg>

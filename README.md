@@ -12,11 +12,11 @@ I work with TypeScript, React, Node.js, Python, PostgreSQL, MongoDB, and Redis. 
 | --- | --- |
 | [bioRxiv Abstract Classification](https://github.com/VarunPandrangi/biorxiv-abstract-classification) | Triage research abstracts with a reproducible comparison of classical and transformer text classifiers. |
 | [CampusBid](https://github.com/VarunPandrangi/campusbid-auctions) | List and bid on campus goods, with eligibility checks and an auditable auction close. |
-| [CPU LLM Inference API](https://github.com/VarunPandrangi/cpu-llm-inference-api) | Run text generation on CPU and measure request latency with a repeatable benchmark. |
+| [Local Inference Lab](https://github.com/VarunPandrangi/cpu-llm-inference-api) | Compare Q4 and Q8 versions of Qwen3 on CPU. Stream replies, extract typed JSON and measure token speed and memory. |
 | [DeBERTa Sentiment Analysis](https://github.com/VarunPandrangi/deberta-sentiment-analysis) | Compare two reviews and flag long comments whose segments disagree about sentiment. |
 | [Groupd](https://github.com/VarunPandrangi/groupd) | Coordinate student teams, publish assignments, and review submissions in one course workspace. |
 | [Hybrid Predictive Maintenance](https://github.com/sunkenship2025/hybrid-predictive-maintenance) | Compare remaining-useful-life estimates against a baseline on four NASA C-MAPSS datasets. Built with a collaborator. |
-| [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) | Compare Holt and Theil–Sen forecasts against the last price at one- and three-month horizons. |
+| [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) | Choose a price forecast at each horizon using only past errors. Compare trend, seasonal and last-price estimates. |
 | [MediCrypt](https://github.com/VarunPandrangi/medicrypt-record-vault) | Register and verify a synthetic document fingerprint in Team Backlogged’s local Ethereum prototype. |
 | [OPSD PowerDesk](https://github.com/VarunPandrangi/opsd-powerdesk) | Inspect electricity-demand forecasts, intervals, and flagged hours in an interactive replay. |
 | [Power Line Corridor Encroachment Detection](https://github.com/VarunPandrangi/powerline-corridor-encroachment) | Check paired satellite imagery and corridor masks for a model that prioritizes patches for review. |
@@ -28,8 +28,10 @@ I work with TypeScript, React, Node.js, Python, PostgreSQL, MongoDB, and Redis. 
 | Question | Evidence |
 | --- | --- |
 | Can a second close change an auction award? | [CampusBid](https://github.com/VarunPandrangi/campusbid-auctions) serializes bids and settlement. A repeated close returns the recorded outcome. |
-| How often does a model overestimate engine life? | The [C-MAPSS report](https://github.com/sunkenship2025/hybrid-predictive-maintenance/blob/main/results/metrics.json) measures overestimates on 707 test engines across four operating datasets. |
-| Can demand forecasts improve on last week? | In [PowerDesk’s evaluation](https://github.com/VarunPandrangi/opsd-powerdesk/blob/main/outputs/day_ahead.json), the boosted model reduced mean absolute error by 28–34% across three grids. The report also shows where the uncertainty bands fell short. |
+| How often does a model overestimate engine life? | The [C-MAPSS report](https://github.com/sunkenship2025/hybrid-predictive-maintenance/blob/main/results/metrics.json) covers 707 simulated engines. Adding a startup reference reduced overestimates above ten cycles on all four datasets. |
+| Can demand forecasts improve on last week? | In [PowerDesk’s evaluation](https://github.com/VarunPandrangi/opsd-powerdesk/blob/main/outputs/day_ahead.json), the blended model reduced mean absolute error by 31–38% across three grids. The report also shows where the uncertainty bands fell short. |
+| How does quantization affect local generation? | On one laptop, [Qwen3 Q4 decoded at 65.69 tokens/s and Q8 at 43.26](https://github.com/VarunPandrangi/cpu-llm-inference-api/blob/main/local-results.json). Q8 passed one more of six strict checks. |
+| Does the classifier rely on collection keywords? | In a [five-fold comparison](https://github.com/VarunPandrangi/biorxiv-abstract-classification/blob/main/comparison.json), the log-ratio SVM classified 243 of 246 abstracts correctly. Removing the search terms reduced that count to 235. |
 | Does a trend forecast beat the last price? | [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) compares errors one and three months ahead. Each estimate uses the data available on its issue date. |
 
 ![Forecast errors across three electricity grids and four engine datasets. Lower values indicate smaller errors.](docs/workflow.svg)
