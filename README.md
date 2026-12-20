@@ -4,7 +4,7 @@
 
 I build software for decisions that depend on reliable data. My projects help buyers compare offers, students coordinate submissions, and analysts check forecasts against actual outcomes.
 
-I work with TypeScript, React, Node.js, Python, PostgreSQL, MongoDB, and Redis. The project links below lead to setup instructions, workflow diagrams, and reproducible results where available.
+I work with Python, C# and .NET, TypeScript, React, Node.js, PostgreSQL, MongoDB, and Redis. The project links below lead to setup instructions, workflow diagrams, and reproducible results where available.
 
 ## Projects
 
@@ -19,6 +19,7 @@ I work with TypeScript, React, Node.js, Python, PostgreSQL, MongoDB, and Redis. 
 | [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) | Choose a price forecast at each horizon using only past errors. Compare trend, seasonal and last-price estimates. |
 | [MediCrypt](https://github.com/VarunPandrangi/medicrypt-record-vault) | Register and verify a synthetic document fingerprint in Team Backlogged’s local Ethereum prototype. |
 | [OPSD PowerDesk](https://github.com/VarunPandrangi/opsd-powerdesk) | Inspect electricity-demand forecasts, intervals, and flagged hours in an interactive replay. |
+| [Paraglide](https://github.com/VarunPandrangi/paraglide-desktop) | Find and operate Windows controls by voice or text. Run Qwen3.5 Vision locally, preview the target and approve each edit. |
 | [Power Line Corridor Encroachment Detection](https://github.com/VarunPandrangi/powerline-corridor-encroachment) | Check paired satellite imagery and corridor masks for a model that prioritizes patches for review. |
 | [ProcureBot](https://github.com/VarunPandrangi/procurebot) | Negotiate with suppliers in a shared transcript, intervene in automated replies, and export the record. |
 | [ProcureX](https://github.com/VarunPandrangi/procurex-bidding-platform) | Run competitive enquiries and follow-up negotiations with separate buyer and supplier views, award previews, and an audit trail. |
