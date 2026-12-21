@@ -19,7 +19,6 @@ I work with Python, C# and .NET, TypeScript, React, Node.js, PostgreSQL, MongoDB
 | [Material Price Forecaster](https://github.com/VarunPandrangi/material-price-forecaster) | Choose a price forecast at each horizon using only past errors. Compare trend, seasonal and last-price estimates. |
 | [MediCrypt](https://github.com/VarunPandrangi/medicrypt-record-vault) | Register and verify a synthetic document fingerprint in Team Backlogged’s local Ethereum prototype. |
 | [OPSD PowerDesk](https://github.com/VarunPandrangi/opsd-powerdesk) | Inspect electricity-demand forecasts, intervals, and flagged hours in an interactive replay. |
-| [TARS Desktop](https://github.com/VarunPandrangi/tars-desktop) | Ask what changed in a Windows app, find controls by voice and review edits before they run. Optional Qwen3.5 Vision captions run locally. |
 | [Power Line Corridor Encroachment Detection](https://github.com/VarunPandrangi/powerline-corridor-encroachment) | Check paired satellite imagery and corridor masks for a model that prioritizes patches for review. |
 | [ProcureBot](https://github.com/VarunPandrangi/procurebot) | Negotiate with suppliers in a shared transcript, intervene in automated replies, and export the record. |
 | [ProcureX](https://github.com/VarunPandrangi/procurex-bidding-platform) | Run competitive enquiries and follow-up negotiations with separate buyer and supplier views, award previews, and an audit trail. |
